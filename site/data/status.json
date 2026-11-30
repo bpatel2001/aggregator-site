@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-29T21:48:44+00:00",
+ "run_at": "2026-11-30T03:30:00+00:00",
  "check_only": false,
  "companies": {
   "Walmart": {
@@ -9,25 +9,25 @@
    "scanned": 847,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 70.6
+   "seconds": 70.1
   },
   "Amazon": {
    "ok": true,
    "partial": false,
    "errors": [],
    "scanned": 600,
-   "junior_roles": 456,
+   "junior_roles": 454,
    "capped": true,
-   "seconds": 8.6
+   "seconds": 7.9
   },
   "CVS Health": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 456,
+   "scanned": 455,
    "junior_roles": 9,
    "capped": true,
-   "seconds": 18.0
+   "seconds": 17.8
   },
   "Elevance Health": {
    "ok": true,
@@ -36,7 +36,7 @@
    "scanned": 24,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 1.7
+   "seconds": 1.9
   },
   "Cigna": {
    "ok": true,
@@ -45,16 +45,16 @@
    "scanned": 341,
    "junior_roles": 20,
    "capped": true,
-   "seconds": 27.4
+   "seconds": 28.4
   },
   "Centene": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 330,
+   "scanned": 329,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 22.9
+   "seconds": 23.1
   },
   "Humana": {
    "ok": true,
@@ -72,25 +72,25 @@
    "scanned": 328,
    "junior_roles": 10,
    "capped": true,
-   "seconds": 24.3
+   "seconds": 24.0
   },
   "McKesson": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 367,
+   "scanned": 366,
    "junior_roles": 18,
    "capped": true,
-   "seconds": 33.0
+   "seconds": 31.7
   },
   "Chevron": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 48,
-   "junior_roles": 6,
+   "scanned": 46,
+   "junior_roles": 5,
    "capped": false,
-   "seconds": 2.6
+   "seconds": 2.8
   },
   "Marathon Petroleum": {
    "ok": true,
@@ -99,7 +99,7 @@
    "scanned": 100,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 7.3
+   "seconds": 6.8
   },
   "Bank of America": {
    "ok": true,
@@ -108,7 +108,7 @@
    "scanned": 156,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 7.9
+   "seconds": 8.1
   },
   "Wells Fargo": {
    "ok": true,
@@ -117,52 +117,52 @@
    "scanned": 319,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 21.8
+   "seconds": 22.1
   },
   "Citigroup": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 800,
+   "scanned": 793,
    "junior_roles": 135,
    "capped": true,
-   "seconds": 57.8
+   "seconds": 60.4
   },
   "Capital One": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 446,
+   "scanned": 444,
    "junior_roles": 2,
    "capped": true,
-   "seconds": 20.5
+   "seconds": 20.0
   },
   "U.S. Bancorp": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 445,
+   "scanned": 443,
    "junior_roles": 7,
    "capped": true,
-   "seconds": 33.3
+   "seconds": 32.2
   },
   "PNC Financial": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 324,
+   "scanned": 323,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 27.1
+   "seconds": 27.7
   },
   "Truist Financial": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 545,
+   "scanned": 544,
    "junior_roles": 23,
    "capped": true,
-   "seconds": 45.6
+   "seconds": 44.0
   },
   "KeyCorp": {
    "ok": true,
@@ -171,16 +171,16 @@
    "scanned": 53,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 5.4
+   "seconds": 5.8
   },
   "State Street": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 461,
+   "scanned": 465,
    "junior_roles": 57,
    "capped": true,
-   "seconds": 32.8
+   "seconds": 33.3
   },
   "Fannie Mae": {
    "ok": true,
@@ -189,7 +189,7 @@
    "scanned": 46,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 5.3
+   "seconds": 4.8
   },
   "USAA": {
    "ok": true,
@@ -198,7 +198,7 @@
    "scanned": 39,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   "Travelers": {
    "ok": true,
@@ -207,7 +207,7 @@
    "scanned": 377,
    "junior_roles": 4,
    "capped": true,
-   "seconds": 37.7
+   "seconds": 37.1
   },
   "Allstate": {
    "ok": true,
@@ -216,7 +216,7 @@
    "scanned": 349,
    "junior_roles": 6,
    "capped": true,
-   "seconds": 32.3
+   "seconds": 32.8
   },
   "Nationwide": {
    "ok": true,
@@ -225,7 +225,7 @@
    "scanned": 127,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 12.4
+   "seconds": 12.1
   },
   "Voya Financial": {
    "ok": true,
@@ -234,7 +234,7 @@
    "scanned": 95,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 6.5
+   "seconds": 6.9
   },
   "T. Rowe Price": {
    "ok": true,
@@ -243,16 +243,16 @@
    "scanned": 124,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 11.8
+   "seconds": 10.9
   },
   "Mastercard": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 255,
+   "scanned": 254,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 21.9
+   "seconds": 21.6
   },
   "Visa": {
    "ok": true,
@@ -261,7 +261,7 @@
    "scanned": 38,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 3.4
+   "seconds": 3.5
   },
   "PayPal": {
    "ok": true,
@@ -276,10 +276,10 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 142,
-   "junior_roles": 17,
+   "scanned": 139,
+   "junior_roles": 16,
    "capped": false,
-   "seconds": 7.2
+   "seconds": 6.8
   },
   "Salesforce": {
    "ok": true,
@@ -288,16 +288,16 @@
    "scanned": 563,
    "junior_roles": 19,
    "capped": true,
-   "seconds": 32.7
+   "seconds": 32.2
   },
   "Workday": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 324,
+   "scanned": 323,
    "junior_roles": 24,
    "capped": true,
-   "seconds": 67.9
+   "seconds": 69.4
   },
   "Adobe": {
    "ok": true,
@@ -306,16 +306,16 @@
    "scanned": 254,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 20.9
+   "seconds": 21.4
   },
   "NVIDIA": {
    "ok": true,
    "partial": false,
    "errors": [],
    "scanned": 648,
-   "junior_roles": 124,
+   "junior_roles": 125,
    "capped": true,
-   "seconds": 43.3
+   "seconds": 42.6
   },
   "Intel": {
    "ok": true,
@@ -324,7 +324,7 @@
    "scanned": 502,
    "junior_roles": 84,
    "capped": true,
-   "seconds": 36.1
+   "seconds": 37.0
   },
   "Micron Technology": {
    "ok": true,
@@ -333,7 +333,7 @@
    "scanned": 448,
    "junior_roles": 33,
    "capped": true,
-   "seconds": 18.0
+   "seconds": 17.8
   },
   "Broadcom": {
    "ok": true,
@@ -342,7 +342,7 @@
    "scanned": 177,
    "junior_roles": 21,
    "capped": false,
-   "seconds": 6.6
+   "seconds": 6.8
   },
   "Qualcomm": {
    "ok": true,
@@ -351,7 +351,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 1.9
+   "seconds": 1.5
   },
   "Applied Materials": {
    "ok": true,
@@ -360,7 +360,7 @@
    "scanned": 619,
    "junior_roles": 67,
    "capped": true,
-   "seconds": 36.1
+   "seconds": 35.9
   },
   "Dell Technologies": {
    "ok": false,
@@ -371,25 +371,25 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 14.0
+   "seconds": 13.5
   },
   "HP Inc.": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 155,
-   "junior_roles": 38,
+   "scanned": 156,
+   "junior_roles": 39,
    "capped": true,
-   "seconds": 31.4
+   "seconds": 30.7
   },
   "Hewlett Packard Enterprise": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 518,
+   "scanned": 517,
    "junior_roles": 108,
    "capped": true,
-   "seconds": 39.4
+   "seconds": 40.2
   },
   "Motorola Solutions": {
    "ok": true,
@@ -398,7 +398,7 @@
    "scanned": 466,
    "junior_roles": 110,
    "capped": true,
-   "seconds": 33.4
+   "seconds": 32.7
   },
   "Comcast": {
    "ok": true,
@@ -407,7 +407,7 @@
    "scanned": 68,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 2.7
+   "seconds": 2.5
   },
   "AT&T": {
    "ok": true,
@@ -416,7 +416,7 @@
    "scanned": 337,
    "junior_roles": 7,
    "capped": true,
-   "seconds": 22.8
+   "seconds": 22.3
   },
   "Walt Disney": {
    "ok": true,
@@ -425,34 +425,34 @@
    "scanned": 4,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 1.2
+   "seconds": 1.4
   },
   "Expedia Group": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 41,
+   "scanned": 40,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 1.5
+   "seconds": 1.6
   },
   "Target": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 238,
+   "scanned": 237,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 23.7
+   "seconds": 23.4
   },
   "Boeing": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 445,
+   "scanned": 441,
    "junior_roles": 31,
    "capped": true,
-   "seconds": 35.3
+   "seconds": 34.9
   },
   "RTX": {
    "ok": true,
@@ -461,25 +461,25 @@
    "scanned": 466,
    "junior_roles": 44,
    "capped": true,
-   "seconds": 17.6
+   "seconds": 17.1
   },
   "Northrop Grumman": {
    "ok": true,
    "partial": false,
    "errors": [],
    "scanned": 476,
-   "junior_roles": 32,
+   "junior_roles": 31,
    "capped": true,
-   "seconds": 23.3
+   "seconds": 21.8
   },
   "GE Aerospace": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 140,
+   "scanned": 141,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 5.0
+   "seconds": 5.1
   },
   "GE Vernova": {
    "ok": true,
@@ -488,7 +488,7 @@
    "scanned": 396,
    "junior_roles": 27,
    "capped": true,
-   "seconds": 16.8
+   "seconds": 15.6
   },
   "Leidos": {
    "ok": true,
@@ -497,7 +497,7 @@
    "scanned": 482,
    "junior_roles": 176,
    "capped": true,
-   "seconds": 48.9
+   "seconds": 48.6
   },
   "KBR": {
    "ok": true,
@@ -506,7 +506,7 @@
    "scanned": 579,
    "junior_roles": 45,
    "capped": true,
-   "seconds": 34.0
+   "seconds": 33.8
   },
   "Otis Worldwide": {
    "ok": true,
@@ -515,16 +515,16 @@
    "scanned": 330,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 19.5
+   "seconds": 19.0
   },
   "Carrier Global": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 418,
+   "scanned": 417,
    "junior_roles": 8,
    "capped": true,
-   "seconds": 25.5
+   "seconds": 26.5
   },
   "General Motors": {
    "ok": true,
@@ -533,7 +533,7 @@
    "scanned": 418,
    "junior_roles": 20,
    "capped": true,
-   "seconds": 41.5
+   "seconds": 42.2
   },
   "3M": {
    "ok": true,
@@ -542,25 +542,25 @@
    "scanned": 342,
    "junior_roles": 23,
    "capped": true,
-   "seconds": 22.0
+   "seconds": 23.7
   },
   "Pfizer": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 322,
+   "scanned": 321,
    "junior_roles": 2,
    "capped": true,
-   "seconds": 24.1
+   "seconds": 24.4
   },
   "Merck": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 137,
-   "junior_roles": 5,
+   "scanned": 133,
+   "junior_roles": 6,
    "capped": false,
-   "seconds": 6.2
+   "seconds": 6.3
   },
   "Eli Lilly": {
    "ok": true,
@@ -569,16 +569,16 @@
    "scanned": 470,
    "junior_roles": 9,
    "capped": true,
-   "seconds": 27.6
+   "seconds": 26.9
   },
   "Abbott Laboratories": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 533,
+   "scanned": 532,
    "junior_roles": 14,
    "capped": true,
-   "seconds": 42.2
+   "seconds": 43.8
   },
   "Thermo Fisher Scientific": {
    "ok": true,
@@ -587,16 +587,16 @@
    "scanned": 460,
    "junior_roles": 35,
    "capped": true,
-   "seconds": 17.2
+   "seconds": 17.5
   },
   "Stryker": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 469,
+   "scanned": 467,
    "junior_roles": 10,
    "capped": true,
-   "seconds": 30.8
+   "seconds": 30.5
   },
   "IQVIA": {
    "ok": true,
@@ -605,16 +605,16 @@
    "scanned": 570,
    "junior_roles": 35,
    "capped": true,
-   "seconds": 37.3
+   "seconds": 38.5
   },
   "Kraft Heinz": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 399,
+   "scanned": 398,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 22.4
+   "seconds": 21.8
   },
   "Mondelez International": {
    "ok": true,
@@ -623,7 +623,7 @@
    "scanned": 346,
    "junior_roles": 5,
    "capped": true,
-   "seconds": 32.8
+   "seconds": 30.5
   },
   "Constellation Brands": {
    "ok": true,
@@ -632,7 +632,7 @@
    "scanned": 27,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 2.7
+   "seconds": 2.6
   },
   "Lennar": {
    "ok": true,
@@ -641,16 +641,16 @@
    "scanned": 81,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 6.1
+   "seconds": 5.7
   },
   "Airbnb": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 200,
+   "scanned": 199,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "DoorDash": {
    "ok": true,
@@ -659,7 +659,7 @@
    "scanned": 401,
    "junior_roles": 27,
    "capped": false,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "Cisco": {
    "ok": true,
@@ -668,25 +668,25 @@
    "scanned": 395,
    "junior_roles": 173,
    "capped": true,
-   "seconds": 17.2
+   "seconds": 17.8
   },
   "Analog Devices": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 520,
+   "scanned": 515,
    "junior_roles": 44,
    "capped": true,
-   "seconds": 36.0
+   "seconds": 35.5
   },
   "KLA": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 620,
+   "scanned": 618,
    "junior_roles": 198,
    "capped": true,
-   "seconds": 35.0
+   "seconds": 39.6
   },
   "Unum Group": {
    "ok": true,
@@ -695,7 +695,7 @@
    "scanned": 65,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 6.0
+   "seconds": 5.9
   },
   "CDW": {
    "ok": true,
@@ -704,7 +704,7 @@
    "scanned": 53,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 3.9
+   "seconds": 4.7
   },
   "General Dynamics (GDIT)": {
    "ok": true,
@@ -713,7 +713,7 @@
    "scanned": 439,
    "junior_roles": 110,
    "capped": true,
-   "seconds": 33.6
+   "seconds": 33.9
   },
   "Prudential Financial": {
    "ok": true,
@@ -722,7 +722,7 @@
    "scanned": 49,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 3.5
+   "seconds": 3.1
   },
   "Booz Allen Hamilton": {
    "ok": true,
@@ -731,7 +731,7 @@
    "scanned": 487,
    "junior_roles": 255,
    "capped": true,
-   "seconds": 34.8
+   "seconds": 36.4
   },
   "Nordstrom": {
    "ok": true,
@@ -740,7 +740,7 @@
    "scanned": 121,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 8.1
+   "seconds": 7.9
   },
   "Northwestern Mutual": {
    "ok": true,
@@ -749,7 +749,7 @@
    "scanned": 29,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 3.1
+   "seconds": 3.4
   },
   "PulteGroup": {
    "ok": true,
@@ -758,7 +758,7 @@
    "scanned": 63,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 4.1
+   "seconds": 4.3
   },
   "Ameriprise Financial": {
    "ok": true,
@@ -767,7 +767,7 @@
    "scanned": 46,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 4.1
+   "seconds": 4.0
   },
   "Synchrony Financial": {
    "ok": true,
@@ -776,7 +776,7 @@
    "scanned": 28,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 4.9
+   "seconds": 5.0
   },
   "Ally Financial": {
    "ok": true,
@@ -785,16 +785,16 @@
    "scanned": 76,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 6.8
+   "seconds": 5.2
   },
   "BlackRock": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 106,
+   "scanned": 103,
    "junior_roles": 14,
    "capped": false,
-   "seconds": 4.7
+   "seconds": 5.0
   },
   "S&P Global": {
    "ok": true,
@@ -803,7 +803,7 @@
    "scanned": 319,
    "junior_roles": 4,
    "capped": true,
-   "seconds": 27.0
+   "seconds": 27.9
   },
   "Amgen": {
    "ok": true,
@@ -812,43 +812,43 @@
    "scanned": 794,
    "junior_roles": 30,
    "capped": true,
-   "seconds": 48.8
+   "seconds": 47.9
   },
   "Gilead Sciences": {
    "ok": true,
    "partial": false,
    "errors": [],
    "scanned": 308,
-   "junior_roles": 1,
+   "junior_roles": 2,
    "capped": true,
-   "seconds": 17.3
+   "seconds": 18.7
   },
   "Bristol Myers Squibb": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 386,
+   "scanned": 380,
    "junior_roles": 2,
    "capped": true,
-   "seconds": 26.3
+   "seconds": 25.5
   },
   "Labcorp": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 83,
+   "scanned": 81,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 3.2
+   "seconds": 2.9
   },
   "Johnson & Johnson": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 315,
+   "scanned": 303,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 12.4
+   "seconds": 11.8
   },
   "Danaher": {
    "ok": true,
@@ -857,7 +857,7 @@
    "scanned": 346,
    "junior_roles": 13,
    "capped": true,
-   "seconds": 19.6
+   "seconds": 19.4
   },
   "Becton Dickinson": {
    "ok": true,
@@ -866,34 +866,36 @@
    "scanned": 369,
    "junior_roles": 1,
    "capped": true,
-   "seconds": 29.4
+   "seconds": 29.0
   },
   "Baker Hughes": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 399,
+   "scanned": 396,
    "junior_roles": 17,
    "capped": true,
-   "seconds": 28.0
+   "seconds": 27.9
   },
   "JPMorgan Chase": {
    "ok": true,
    "partial": false,
    "errors": [],
    "scanned": 1000,
-   "junior_roles": 10,
+   "junior_roles": 9,
    "capped": true,
-   "seconds": 14.0
+   "seconds": 13.8
   },
   "Microsoft": {
-   "ok": true,
+   "ok": false,
    "partial": false,
-   "errors": [],
-   "scanned": 10,
-   "junior_roles": 12,
+   "errors": [
+    "HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software+engineer&location=&start=0&sort_by=timestamp"
+   ],
+   "scanned": 0,
+   "junior_roles": 6,
    "capped": true,
-   "seconds": 6.8
+   "seconds": 2.3
   },
   "Netflix": {
    "ok": true,
@@ -902,25 +904,27 @@
    "scanned": 139,
    "junior_roles": 20,
    "capped": false,
-   "seconds": 27.2
+   "seconds": 26.0
   },
   "Lockheed Martin": {
-   "ok": true,
+   "ok": false,
    "partial": false,
-   "errors": [],
-   "scanned": 140,
-   "junior_roles": 114,
+   "errors": [
+    "HTTP 429 from https://lockheedmartin.eightfold.ai/api/pcsx/search?domain=lockheedmartin.com&query=software+engineer&location=&start=0&sort_by=timestamp"
+   ],
+   "scanned": 0,
+   "junior_roles": 67,
    "capped": true,
-   "seconds": 27.2
+   "seconds": 2.2
   },
   "Morgan Stanley": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 170,
+   "scanned": 169,
    "junior_roles": 16,
    "capped": false,
-   "seconds": 35.9
+   "seconds": 35.1
   },
   "Ford Motor": {
    "ok": true,
@@ -929,16 +933,16 @@
    "scanned": 150,
    "junior_roles": 29,
    "capped": true,
-   "seconds": 32.9
+   "seconds": 31.9
   },
   "Deere & Company": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 113,
+   "scanned": 112,
    "junior_roles": 29,
    "capped": false,
-   "seconds": 26.4
+   "seconds": 26.6
   },
   "Starbucks": {
    "ok": true,
@@ -947,7 +951,7 @@
    "scanned": 38,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 9.7
+   "seconds": 9.2
   },
   "Autodesk": {
    "ok": true,
@@ -956,7 +960,7 @@
    "scanned": 7,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 4.2
+   "seconds": 3.7
   },
   "Cadence Design Systems": {
    "ok": true,
@@ -974,16 +978,16 @@
    "scanned": 177,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 14.4
+   "seconds": 13.9
   },
   "Red Hat": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 139,
-   "junior_roles": 3,
+   "scanned": 127,
+   "junior_roles": 2,
    "capped": false,
-   "seconds": 9.3
+   "seconds": 9.1
   },
   "CrowdStrike": {
    "ok": true,
@@ -992,16 +996,16 @@
    "scanned": 181,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 12.5
+   "seconds": 13.9
   },
   "Snap": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 181,
+   "scanned": 182,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 13.1
+   "seconds": 13.4
   },
   "Fidelity Investments": {
    "ok": true,
@@ -1010,16 +1014,16 @@
    "scanned": 193,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 14.9
+   "seconds": 14.6
   },
   "Accenture": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 890,
-   "junior_roles": 778,
+   "scanned": 889,
+   "junior_roles": 765,
    "capped": true,
-   "seconds": 99.3
+   "seconds": 96.9
   },
   "Blue Origin": {
    "ok": true,
@@ -1028,7 +1032,7 @@
    "scanned": 456,
    "junior_roles": 17,
    "capped": true,
-   "seconds": 26.1
+   "seconds": 27.6
   },
   "GlobalFoundries": {
    "ok": true,
@@ -1037,7 +1041,7 @@
    "scanned": 538,
    "junior_roles": 17,
    "capped": true,
-   "seconds": 29.8
+   "seconds": 30.2
   },
   "Cox Enterprises": {
    "ok": true,
@@ -1046,7 +1050,7 @@
    "scanned": 91,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 3.8
+   "seconds": 3.9
   },
   "ICF": {
    "ok": true,
@@ -1055,43 +1059,43 @@
    "scanned": 314,
    "junior_roles": 26,
    "capped": true,
-   "seconds": 20.8
+   "seconds": 19.7
   },
   "Medtronic": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 396,
+   "scanned": 397,
    "junior_roles": 18,
    "capped": true,
-   "seconds": 39.6
+   "seconds": 38.5
   },
   "Thomson Reuters": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 343,
+   "scanned": 337,
    "junior_roles": 9,
    "capped": true,
-   "seconds": 24.2
+   "seconds": 23.1
   },
   "Stripe": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 771,
+   "scanned": 770,
    "junior_roles": 69,
    "capped": false,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   "Databricks": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 889,
+   "scanned": 887,
    "junior_roles": 20,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Coinbase": {
    "ok": true,
@@ -1124,10 +1128,10 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 532,
+   "scanned": 534,
    "junior_roles": 29,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Datadog": {
    "ok": true,
@@ -1136,7 +1140,7 @@
    "scanned": 392,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Reddit": {
    "ok": true,
@@ -1190,13 +1194,13 @@
    "scanned": 424,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Okta": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 360,
+   "scanned": 359,
    "junior_roles": 2,
    "capped": false,
    "seconds": 0.1
@@ -1208,7 +1212,7 @@
    "scanned": 257,
    "junior_roles": 22,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Anthropic": {
    "ok": true,
@@ -1217,7 +1221,7 @@
    "scanned": 634,
    "junior_roles": 18,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "SoFi": {
    "ok": false,
@@ -1228,7 +1232,7 @@
    "scanned": 7,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Toast": {
    "ok": true,
@@ -1243,7 +1247,7 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 85,
+   "scanned": 86,
    "junior_roles": 3,
    "capped": false,
    "seconds": 0.1
@@ -1306,7 +1310,7 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 311,
+   "scanned": 312,
    "junior_roles": 3,
    "capped": false,
    "seconds": 0.1
@@ -1318,31 +1322,31 @@
    "scanned": 107,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Anduril": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 2598,
+   "scanned": 2597,
    "junior_roles": 161,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "SpaceX": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 2891,
+   "scanned": 2896,
    "junior_roles": 250,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Verkada": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 349,
+   "scanned": 350,
    "junior_roles": 16,
    "capped": false,
    "seconds": 0.1
@@ -1362,7 +1366,7 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 352,
+   "scanned": 351,
    "junior_roles": 20,
    "capped": false,
    "seconds": 0.1
@@ -1374,7 +1378,7 @@
    "scanned": 58,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "Brex": {
    "ok": true,
@@ -1472,7 +1476,7 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 305,
+   "scanned": 301,
    "junior_roles": 130,
    "capped": false,
    "seconds": 0.9
@@ -1484,7 +1488,7 @@
    "scanned": 98,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 1.5
+   "seconds": 0.7
   },
   "Plaid": {
    "ok": false,
@@ -1495,7 +1499,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "OpenAI": {
    "ok": true,
@@ -1513,7 +1517,7 @@
    "scanned": 174,
    "junior_roles": 19,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Ramp": {
    "ok": true,
@@ -1531,7 +1535,7 @@
    "scanned": 38,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "Whatnot": {
    "ok": false,
@@ -1551,7 +1555,7 @@
    "scanned": 87,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.0
   }
  }
 }
