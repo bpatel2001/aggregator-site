@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T04:26:39+00:00",
+ "run_at": "2026-12-05T14:28:12+00:00",
  "check_only": false,
  "companies": {
   "Walmart": {
@@ -8,10 +8,10 @@
    "errors": [
     "HTTP 429 from https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
    ],
-   "scanned": 400,
+   "scanned": 484,
    "junior_roles": 0,
    "capped": true,
-   "seconds": 52.6
+   "seconds": 53.6
   },
   "Amazon": {
    "ok": true,
@@ -20,29 +20,29 @@
    "scanned": 600,
    "junior_roles": 435,
    "capped": true,
-   "seconds": 5.8
+   "seconds": 11.5
   },
   "CVS Health": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 2,
+   "scanned": 20,
+   "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 15.1
   },
   "Elevance Health": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 2,
+   "scanned": 20,
+   "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 15.0
   },
   "Cigna": {
    "ok": false,
@@ -64,7 +64,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Humana": {
    "ok": false,
@@ -86,19 +86,19 @@
    "scanned": 0,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "McKesson": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs",
     "HTTP 429 from https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/CoverMyMeds_External_Careers/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 16,
+   "scanned": 100,
+   "junior_roles": 10,
    "capped": false,
-   "seconds": 25.9
+   "seconds": 42.0
   },
   "Chevron": {
    "ok": false,
@@ -110,7 +110,7 @@
    "scanned": 0,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 24.2
+   "seconds": 24.3
   },
   "Marathon Petroleum": {
    "ok": false,
@@ -121,7 +121,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Bank of America": {
    "ok": false,
@@ -132,7 +132,7 @@
    "scanned": 0,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Wells Fargo": {
    "ok": false,
@@ -143,7 +143,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Citigroup": {
    "ok": false,
@@ -154,29 +154,27 @@
    "scanned": 0,
    "junior_roles": 12,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Capital One": {
-   "ok": false,
-   "partial": true,
-   "errors": [
-    "HTTP 429 from https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
-   ],
-   "scanned": 20,
-   "junior_roles": 0,
-   "capped": false,
-   "seconds": 18.9
+   "ok": true,
+   "partial": false,
+   "errors": [],
+   "scanned": 453,
+   "junior_roles": 2,
+   "capped": true,
+   "seconds": 19.8
   },
   "U.S. Bancorp": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 15.5
+   "seconds": 12.2
   },
   "PNC Financial": {
    "ok": false,
@@ -184,32 +182,32 @@
    "errors": [
     "HTTP 429 from https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs"
    ],
-   "scanned": 20,
+   "scanned": 40,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 19.9
+   "seconds": 17.5
   },
   "Truist Financial": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs"
    ],
-   "scanned": 40,
+   "scanned": 0,
    "junior_roles": 17,
    "capped": false,
-   "seconds": 14.8
+   "seconds": 12.2
   },
   "KeyCorp": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://keybank.wd5.myworkdayjobs.com/wday/cxs/keybank/External_Career_Site/jobs"
    ],
-   "scanned": 49,
+   "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 16.7
+   "seconds": 12.2
   },
   "State Street": {
    "ok": false,
@@ -220,7 +218,7 @@
    "scanned": 0,
    "junior_roles": 11,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Fannie Mae": {
    "ok": false,
@@ -231,7 +229,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "USAA": {
    "ok": false,
@@ -240,20 +238,20 @@
     "HTTP 429 from https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD/jobs"
    ],
    "scanned": 20,
-   "junior_roles": 0,
+   "junior_roles": 1,
    "capped": false,
-   "seconds": 18.8
+   "seconds": 15.3
   },
   "Travelers": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://travelers.wd5.myworkdayjobs.com/wday/cxs/travelers/External/jobs"
    ],
-   "scanned": 0,
+   "scanned": 20,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 19.4
   },
   "Allstate": {
    "ok": false,
@@ -264,18 +262,18 @@
    "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 12.1
   },
   "Nationwide": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://nationwide.wd1.myworkdayjobs.com/wday/cxs/nationwide/Nationwide_Career/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 3,
+   "scanned": 20,
+   "junior_roles": 2,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 17.6
   },
   "Voya Financial": {
    "ok": false,
@@ -286,7 +284,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "T. Rowe Price": {
    "ok": false,
@@ -294,10 +292,10 @@
    "errors": [
     "HTTP 429 from https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs"
    ],
-   "scanned": 34,
+   "scanned": 18,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 18.4
+   "seconds": 13.2
   },
   "Mastercard": {
    "ok": false,
@@ -308,7 +306,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Visa": {
    "ok": false,
@@ -319,7 +317,7 @@
    "scanned": 0,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "PayPal": {
    "ok": false,
@@ -330,7 +328,7 @@
    "scanned": 0,
    "junior_roles": 11,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.4
   },
   "Fiserv": {
    "ok": false,
@@ -341,63 +339,61 @@
    "scanned": 0,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Salesforce": {
-   "ok": false,
-   "partial": true,
-   "errors": [
-    "HTTP 429 from https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-   ],
-   "scanned": 20,
-   "junior_roles": 1,
-   "capped": false,
-   "seconds": 13.1
+   "ok": true,
+   "partial": false,
+   "errors": [],
+   "scanned": 552,
+   "junior_roles": 13,
+   "capped": true,
+   "seconds": 31.6
   },
   "Workday": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
     "HTTP 429 from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
    ],
-   "scanned": 22,
+   "scanned": 0,
    "junior_roles": 10,
    "capped": false,
-   "seconds": 35.0
+   "seconds": 24.5
   },
   "Adobe": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 6,
+   "scanned": 20,
+   "junior_roles": 4,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 13.3
   },
   "NVIDIA": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 6,
+   "scanned": 20,
+   "junior_roles": 5,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 13.7
   },
   "Intel": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 62,
+   "scanned": 40,
+   "junior_roles": 35,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 18.8
   },
   "Micron Technology": {
    "ok": true,
@@ -406,7 +402,7 @@
    "scanned": 212,
    "junior_roles": 3,
    "capped": true,
-   "seconds": 53.8
+   "seconds": 52.1
   },
   "Broadcom": {
    "ok": false,
@@ -423,10 +419,10 @@
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 120,
-   "junior_roles": 9,
-   "capped": true,
-   "seconds": 37.5
+   "scanned": 0,
+   "junior_roles": 0,
+   "capped": false,
+   "seconds": 1.6
   },
   "Applied Materials": {
    "ok": false,
@@ -448,7 +444,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 28.5
+   "seconds": 24.0
   },
   "HP Inc.": {
    "ok": true,
@@ -457,38 +453,40 @@
    "scanned": 155,
    "junior_roles": 37,
    "capped": true,
-   "seconds": 28.9
+   "seconds": 27.5
   },
   "Hewlett Packard Enterprise": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/WFMathpe/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 12,
+   "scanned": 40,
+   "junior_roles": 22,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 17.1
   },
   "Motorola Solutions": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 28,
+   "scanned": 60,
+   "junior_roles": 37,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 15.5
   },
   "Comcast": {
-   "ok": true,
-   "partial": false,
-   "errors": [],
-   "scanned": 73,
-   "junior_roles": 8,
+   "ok": false,
+   "partial": true,
+   "errors": [
+    "HTTP 429 from https://comcast.wd115.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   ],
+   "scanned": 60,
+   "junior_roles": 6,
    "capped": false,
-   "seconds": 4.7
+   "seconds": 16.9
   },
   "AT&T": {
    "ok": false,
@@ -500,7 +498,7 @@
    "scanned": 0,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 24.3
+   "seconds": 24.6
   },
   "Walt Disney": {
    "ok": false,
@@ -511,18 +509,16 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Expedia Group": {
-   "ok": false,
-   "partial": true,
-   "errors": [
-    "HTTP 429 from https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-   ],
-   "scanned": 40,
+   "ok": true,
+   "partial": false,
+   "errors": [],
+   "scanned": 47,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 17.6
+   "seconds": 2.6
   },
   "Target": {
    "ok": false,
@@ -533,7 +529,7 @@
    "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "Boeing": {
    "ok": false,
@@ -544,7 +540,7 @@
    "scanned": 0,
    "junior_roles": 21,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "RTX": {
    "ok": false,
@@ -555,7 +551,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Northrop Grumman": {
    "ok": true,
@@ -564,18 +560,18 @@
    "scanned": 151,
    "junior_roles": 4,
    "capped": true,
-   "seconds": 39.5
+   "seconds": 39.4
   },
   "GE Aerospace": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 15.0
+   "seconds": 12.2
   },
   "GE Vernova": {
    "ok": false,
@@ -586,29 +582,29 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Leidos": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
    ],
-   "scanned": 0,
+   "scanned": 20,
    "junior_roles": 19,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 16.2
   },
   "KBR": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://kbr.wd5.myworkdayjobs.com/wday/cxs/kbr/KBR_Careers/jobs"
    ],
-   "scanned": 0,
+   "scanned": 20,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 13.5
   },
   "Otis Worldwide": {
    "ok": false,
@@ -616,10 +612,10 @@
    "errors": [
     "HTTP 429 from https://otis.wd504.myworkdayjobs.com/wday/cxs/otis/REC_Ext_Gateway/jobs"
    ],
-   "scanned": 60,
-   "junior_roles": 0,
+   "scanned": 177,
+   "junior_roles": 1,
    "capped": false,
-   "seconds": 15.2
+   "seconds": 22.3
   },
   "Carrier Global": {
    "ok": false,
@@ -641,7 +637,7 @@
    "scanned": 0,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "3M": {
    "ok": false,
@@ -652,7 +648,7 @@
    "scanned": 0,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "Pfizer": {
    "ok": false,
@@ -663,7 +659,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Merck": {
    "ok": false,
@@ -674,7 +670,7 @@
    "scanned": 0,
    "junior_roles": 6,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Eli Lilly": {
    "ok": false,
@@ -683,10 +679,10 @@
     "HTTP 429 from https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs",
     "HTTP 429 from https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/CMP/jobs"
    ],
-   "scanned": 120,
+   "scanned": 60,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 40.3
+   "seconds": 35.9
   },
   "Abbott Laboratories": {
    "ok": false,
@@ -697,7 +693,7 @@
    "scanned": 0,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Thermo Fisher Scientific": {
    "ok": false,
@@ -708,18 +704,18 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Stryker": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
    ],
-   "scanned": 40,
+   "scanned": 0,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 20.6
+   "seconds": 12.2
   },
   "IQVIA": {
    "ok": false,
@@ -730,7 +726,7 @@
    "scanned": 0,
    "junior_roles": 13,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Kraft Heinz": {
    "ok": false,
@@ -741,7 +737,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Mondelez International": {
    "ok": false,
@@ -752,7 +748,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 13.0
+   "seconds": 13.7
   },
   "Constellation Brands": {
    "ok": false,
@@ -763,19 +759,19 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Lennar": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://lennar.wd1.myworkdayjobs.com/wday/cxs/lennar/lennar_jobs/jobs",
     "HTTP 429 from https://lennar.wd1.myworkdayjobs.com/wday/cxs/lennar/Early_Careers/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 1,
+   "scanned": 20,
+   "junior_roles": 0,
    "capped": false,
-   "seconds": 24.2
+   "seconds": 29.8
   },
   "Airbnb": {
    "ok": true,
@@ -784,38 +780,38 @@
    "scanned": 191,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "DoorDash": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 399,
-   "junior_roles": 27,
+   "scanned": 401,
+   "junior_roles": 28,
    "capped": false,
    "seconds": 0.1
   },
   "Cisco": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
    ],
-   "scanned": 40,
+   "scanned": 0,
    "junior_roles": 9,
    "capped": false,
-   "seconds": 21.8
+   "seconds": 12.2
   },
   "Analog Devices": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 12,
    "capped": false,
-   "seconds": 15.5
+   "seconds": 12.2
   },
   "KLA": {
    "ok": false,
@@ -827,18 +823,18 @@
    "scanned": 0,
    "junior_roles": 18,
    "capped": false,
-   "seconds": 24.2
+   "seconds": 24.4
   },
   "Unum Group": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/external/jobs"
    ],
-   "scanned": 15,
+   "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 13.0
+   "seconds": 12.3
   },
   "CDW": {
    "ok": false,
@@ -849,7 +845,7 @@
    "scanned": 0,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "General Dynamics (GDIT)": {
    "ok": false,
@@ -860,7 +856,7 @@
    "scanned": 0,
    "junior_roles": 10,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 12.4
   },
   "Prudential Financial": {
    "ok": false,
@@ -871,7 +867,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Booz Allen Hamilton": {
    "ok": false,
@@ -882,18 +878,16 @@
    "scanned": 0,
    "junior_roles": 31,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Nordstrom": {
-   "ok": false,
+   "ok": true,
    "partial": false,
-   "errors": [
-    "HTTP 429 from https://nordstrom.wd501.myworkdayjobs.com/wday/cxs/nordstrom/nordstrom_careers/jobs"
-   ],
-   "scanned": 0,
+   "errors": [],
+   "scanned": 118,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 7.8
   },
   "Northwestern Mutual": {
    "ok": false,
@@ -904,7 +898,7 @@
    "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "PulteGroup": {
    "ok": false,
@@ -915,7 +909,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Ameriprise Financial": {
    "ok": false,
@@ -926,7 +920,7 @@
    "scanned": 0,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Synchrony Financial": {
    "ok": false,
@@ -938,7 +932,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 24.2
+   "seconds": 24.5
   },
   "Ally Financial": {
    "ok": false,
@@ -949,7 +943,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "BlackRock": {
    "ok": false,
@@ -960,7 +954,7 @@
    "scanned": 0,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "S&P Global": {
    "ok": false,
@@ -982,7 +976,7 @@
    "scanned": 0,
    "junior_roles": 11,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 12.3
   },
   "Gilead Sciences": {
    "ok": false,
@@ -993,7 +987,7 @@
    "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.4
   },
   "Bristol Myers Squibb": {
    "ok": false,
@@ -1004,7 +998,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "Labcorp": {
    "ok": false,
@@ -1015,18 +1009,18 @@
    "scanned": 0,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "Johnson & Johnson": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 1,
+   "scanned": 20,
+   "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.9
   },
   "Danaher": {
    "ok": false,
@@ -1037,30 +1031,30 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Becton Dickinson": {
    "ok": false,
-   "partial": false,
+   "partial": true,
    "errors": [
     "HTTP 429 from https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_USA/jobs",
     "HTTP 429 from https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/US_EARLY_TALENT_SITE/jobs"
    ],
-   "scanned": 0,
-   "junior_roles": 1,
+   "scanned": 1,
+   "junior_roles": 0,
    "capped": false,
-   "seconds": 24.3
+   "seconds": 27.0
   },
   "Baker Hughes": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 15.5
+   "seconds": 12.3
   },
   "JPMorgan Chase": {
    "ok": true,
@@ -1069,36 +1063,36 @@
    "scanned": 1000,
    "junior_roles": 9,
    "capped": true,
-   "seconds": 14.4
+   "seconds": 11.8
   },
   "Microsoft": {
-   "ok": false,
-   "partial": false,
-   "errors": [
-    "HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software+engineer&location=&start=0&sort_by=timestamp"
-   ],
-   "scanned": 0,
-   "junior_roles": 7,
-   "capped": true,
-   "seconds": 2.4
-  },
-  "Netflix": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 150,
+   "scanned": 10,
+   "junior_roles": 7,
+   "capped": true,
+   "seconds": 6.7
+  },
+  "Netflix": {
+   "ok": false,
+   "partial": false,
+   "errors": [
+    "HTTP 429 from https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=software+engineer&location=&start=0&sort_by=timestamp&num=10"
+   ],
+   "scanned": 0,
    "junior_roles": 20,
    "capped": true,
-   "seconds": 27.9
+   "seconds": 2.3
   },
   "Lockheed Martin": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 50,
+   "scanned": 120,
    "junior_roles": 102,
    "capped": true,
-   "seconds": 10.7
+   "seconds": 23.0
   },
   "Morgan Stanley": {
    "ok": true,
@@ -1107,7 +1101,7 @@
    "scanned": 177,
    "junior_roles": 18,
    "capped": false,
-   "seconds": 52.1
+   "seconds": 35.6
   },
   "Ford Motor": {
    "ok": true,
@@ -1116,25 +1110,25 @@
    "scanned": 151,
    "junior_roles": 31,
    "capped": true,
-   "seconds": 31.1
+   "seconds": 30.5
   },
   "Deere & Company": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 101,
-   "junior_roles": 29,
+   "scanned": 97,
+   "junior_roles": 28,
    "capped": false,
-   "seconds": 34.9
+   "seconds": 21.6
   },
   "Starbucks": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 40,
+   "scanned": 39,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 18.4
+   "seconds": 9.5
   },
   "Autodesk": {
    "ok": false,
@@ -1146,7 +1140,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 24.2
+   "seconds": 24.4
   },
   "Cadence Design Systems": {
    "ok": false,
@@ -1168,7 +1162,7 @@
    "scanned": 0,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Red Hat": {
    "ok": false,
@@ -1190,7 +1184,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Snap": {
    "ok": false,
@@ -1201,7 +1195,7 @@
    "scanned": 0,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Fidelity Investments": {
    "ok": false,
@@ -1212,7 +1206,7 @@
    "scanned": 0,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.4
   },
   "Accenture": {
    "ok": false,
@@ -1223,40 +1217,40 @@
    "scanned": 0,
    "junior_roles": 11,
    "capped": false,
-   "seconds": 13.0
+   "seconds": 13.6
   },
   "Blue Origin": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
    ],
-   "scanned": 40,
+   "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 22.2
+   "seconds": 12.2
   },
   "GlobalFoundries": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 13.2
+   "seconds": 12.2
   },
   "Cox Enterprises": {
    "ok": false,
-   "partial": true,
+   "partial": false,
    "errors": [
     "HTTP 429 from https://cox.wd1.myworkdayjobs.com/wday/cxs/cox/Cox_External_Career_Site_1/jobs"
    ],
-   "scanned": 20,
+   "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 18.9
+   "seconds": 12.3
   },
   "ICF": {
    "ok": false,
@@ -1267,7 +1261,7 @@
    "scanned": 0,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.3
   },
   "Medtronic": {
    "ok": false,
@@ -1278,7 +1272,7 @@
    "scanned": 0,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 12.2
+   "seconds": 12.3
   },
   "Thomson Reuters": {
    "ok": false,
@@ -1289,7 +1283,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 12.1
+   "seconds": 12.2
   },
   "Stripe": {
    "ok": true,
@@ -1298,7 +1292,7 @@
    "scanned": 750,
    "junior_roles": 63,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Databricks": {
    "ok": true,
@@ -1307,7 +1301,7 @@
    "scanned": 847,
    "junior_roles": 19,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Coinbase": {
    "ok": true,
@@ -1316,7 +1310,7 @@
    "scanned": 259,
    "junior_roles": 12,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Robinhood": {
    "ok": true,
@@ -1343,7 +1337,7 @@
    "scanned": 539,
    "junior_roles": 30,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Datadog": {
    "ok": true,
@@ -1352,7 +1346,7 @@
    "scanned": 392,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Reddit": {
    "ok": true,
@@ -1361,7 +1355,7 @@
    "scanned": 171,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Dropbox": {
    "ok": true,
@@ -1370,7 +1364,7 @@
    "scanned": 78,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Figma": {
    "ok": true,
@@ -1379,7 +1373,7 @@
    "scanned": 132,
    "junior_roles": 16,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Discord": {
    "ok": true,
@@ -1388,7 +1382,7 @@
    "scanned": 32,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Instacart": {
    "ok": true,
@@ -1397,16 +1391,16 @@
    "scanned": 104,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "MongoDB": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 433,
+   "scanned": 432,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Okta": {
    "ok": true,
@@ -1415,7 +1409,7 @@
    "scanned": 360,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Roblox": {
    "ok": true,
@@ -1424,16 +1418,16 @@
    "scanned": 257,
    "junior_roles": 19,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Anthropic": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 667,
+   "scanned": 668,
    "junior_roles": 19,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "SoFi": {
    "ok": false,
@@ -1453,7 +1447,7 @@
    "scanned": 293,
    "junior_roles": 4,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Gusto": {
    "ok": true,
@@ -1462,7 +1456,7 @@
    "scanned": 84,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Chime": {
    "ok": true,
@@ -1471,7 +1465,7 @@
    "scanned": 77,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "GitLab": {
    "ok": true,
@@ -1480,16 +1474,16 @@
    "scanned": 231,
    "junior_roles": 9,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Pinterest": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 144,
+   "scanned": 145,
    "junior_roles": 3,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Twilio": {
    "ok": true,
@@ -1498,7 +1492,7 @@
    "scanned": 102,
    "junior_roles": 7,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Scale AI": {
    "ok": true,
@@ -1507,25 +1501,25 @@
    "scanned": 160,
    "junior_roles": 14,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Affirm": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 226,
+   "scanned": 225,
    "junior_roles": 14,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Samsara": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 298,
+   "scanned": 297,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Asana": {
    "ok": true,
@@ -1534,25 +1528,25 @@
    "scanned": 111,
    "junior_roles": 8,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Anduril": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 2599,
+   "scanned": 2603,
    "junior_roles": 163,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "SpaceX": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 3360,
+   "scanned": 3361,
    "junior_roles": 303,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Verkada": {
    "ok": true,
@@ -1561,7 +1555,7 @@
    "scanned": 341,
    "junior_roles": 17,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Applied Intuition": {
    "ok": false,
@@ -1572,16 +1566,16 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Waymo": {
    "ok": true,
    "partial": false,
    "errors": [],
-   "scanned": 334,
+   "scanned": 333,
    "junior_roles": 17,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Duolingo": {
    "ok": true,
@@ -1590,7 +1584,7 @@
    "scanned": 61,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Brex": {
    "ok": true,
@@ -1599,7 +1593,7 @@
    "scanned": 262,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Grammarly": {
    "ok": false,
@@ -1610,7 +1604,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Airtable": {
    "ok": true,
@@ -1619,7 +1613,7 @@
    "scanned": 9,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Peloton": {
    "ok": true,
@@ -1637,7 +1631,7 @@
    "scanned": 81,
    "junior_roles": 18,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Flexport": {
    "ok": true,
@@ -1646,7 +1640,7 @@
    "scanned": 214,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Checkr": {
    "ok": true,
@@ -1655,7 +1649,7 @@
    "scanned": 36,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Braze": {
    "ok": true,
@@ -1664,7 +1658,7 @@
    "scanned": 389,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Canonical": {
    "ok": true,
@@ -1673,7 +1667,7 @@
    "scanned": 318,
    "junior_roles": 54,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "PlayStation (Sony)": {
    "ok": true,
@@ -1682,7 +1676,7 @@
    "scanned": 202,
    "junior_roles": 12,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Palantir": {
    "ok": true,
@@ -1691,7 +1685,7 @@
    "scanned": 302,
    "junior_roles": 132,
    "capped": false,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   "Spotify": {
    "ok": true,
@@ -1700,7 +1694,7 @@
    "scanned": 110,
    "junior_roles": 5,
    "capped": false,
-   "seconds": 0.8
+   "seconds": 0.4
   },
   "Plaid": {
    "ok": false,
@@ -1711,7 +1705,7 @@
    "scanned": 0,
    "junior_roles": 0,
    "capped": false,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "OpenAI": {
    "ok": true,
@@ -1720,7 +1714,7 @@
    "scanned": 884,
    "junior_roles": 158,
    "capped": false,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "Notion": {
    "ok": true,
@@ -1747,7 +1741,7 @@
    "scanned": 38,
    "junior_roles": 1,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "Whatnot": {
    "ok": false,
@@ -1769,7 +1763,7 @@
    "scanned": 0,
    "junior_roles": 2,
    "capped": false,
-   "seconds": 0.0
+   "seconds": 0.1
   }
  }
 }
